@@ -25,7 +25,7 @@ import {createActions, factoryActions} from './actions.js';
 import withVlow from './withVlow.js';
 
 const Vlow = {
-    version: '1.1.29',
+    version: '1.1.30',
 };
 
 Vlow.Store = Store;
